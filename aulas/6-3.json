@@ -1,0 +1,143 @@
+{
+  "id": "6-3",
+  "titulo": "Gimnospermas",
+  "capitulo": "Cap. 06 · Classificação dos vegetais",
+  "paginas": "257–259",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Gimnospermas",
+      "subtitulo": "Araucárias, pinheiros e sementes nuas",
+      "imagem": "midia/grupos-gimnosperma.jpg"
+    },
+    {
+      "tipo": "quiz",
+      "disparadora": true,
+      "pergunta": "O pinhão, que comemos nas festas juninas, é que parte da araucária?",
+      "alternativas": [
+        "Fruto",
+        "Semente",
+        "Flor",
+        "Folha"
+      ],
+      "correta": 1,
+      "explicacao": "O pinhão é a semente da araucária. As gimnospermas não têm frutos: suas sementes são \"nuas\"."
+    },
+    {
+      "tipo": "animacao",
+      "titulo": "Os 4 grupos: gimnospermas",
+      "video": "midia/grupos-vegetais.mp4",
+      "etapas": [
+        {
+          "titulo": "Gimnospermas",
+          "inicio": 29,
+          "fim": 40.4,
+          "pontos": [
+            {
+              "x": 56,
+              "y": 47,
+              "rotulo": "Estróbilo",
+              "explicacao": "Estrutura reprodutiva das gimnospermas. O vento traz o pólen até o estróbilo feminino, onde ficam os óvulos."
+            },
+            {
+              "x": 61,
+              "y": 72,
+              "rotulo": "Semente nua",
+              "explicacao": "Depois da fecundação, o óvulo vira semente. Ela não fica dentro de um fruto: por isso é chamada de nua."
+            },
+            {
+              "x": 50,
+              "y": 64,
+              "rotulo": "Vasos condutores",
+              "explicacao": "Como pteridófitas e angiospermas, as gimnospermas têm vasos que transportam a seiva."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Gimnospermas",
+      "pagina": "257–258",
+      "topicos": [
+        "Têm **vasos condutores** e **sementes**, mas **não têm flores nem frutos**.",
+        "As sementes são **nuas**: não ficam dentro de um fruto.",
+        "Exemplos: **araucária**, pinus, cedros e sequoias.",
+        "Grande novidade: **não dependem da água** para se reproduzir. O vento leva o pólen.",
+        "A semente protege o **embrião** e guarda **reservas nutritivas**."
+      ],
+      "imagem": "midia/grupos-gimnosperma.jpg"
+    },
+    {
+      "tipo": "arrastar",
+      "titulo": "Estróbilo masculino ou feminino?",
+      "instrucao": "Leve cada função para o estróbilo certo (p. 257–258).",
+      "alvos": [
+        {
+          "id": "m",
+          "titulo": "Estróbilo masculino"
+        },
+        {
+          "id": "f",
+          "titulo": "Estróbilo feminino"
+        }
+      ],
+      "rotulos": [
+        {
+          "texto": "Produz o pólen",
+          "alvo": "m"
+        },
+        {
+          "texto": "Tem o gametófito masculino",
+          "alvo": "m"
+        },
+        {
+          "texto": "Produz os óvulos",
+          "alvo": "f"
+        },
+        {
+          "texto": "Forma a oosfera",
+          "alvo": "f"
+        },
+        {
+          "texto": "Recebe o pólen trazido pelo vento",
+          "alvo": "f"
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "pergunta": "Como o gameta masculino chega à oosfera nas gimnospermas, sem precisar de água?",
+      "alternativas": [
+        "Nadando pela chuva",
+        "Pelo tubo polínico, que cresce a partir do grão de pólen",
+        "Pelas raízes",
+        "Pelos soros das folhas"
+      ],
+      "correta": 1,
+      "explicacao": "O vento leva o pólen até o óvulo. Lá, o grão de pólen forma o tubo polínico, que leva os gametas masculinos até a oosfera."
+    },
+    {
+      "tipo": "quiz",
+      "pergunta": "Qual é o papel da gralha-azul na floresta de araucárias?",
+      "alternativas": [
+        "Polinizar as flores",
+        "Comer as folhas doentes",
+        "Espalhar as sementes ao esconder pinhões",
+        "Proteger os ninhos de outras aves"
+      ],
+      "correta": 2,
+      "explicacao": "A gralha-azul esconde pinhões para comer depois. Os que ela esquece germinam e viram novas araucárias (Saiba mais, p. 258)."
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo da aula",
+      "topicos": [
+        "Gimnospermas têm vasos e sementes, mas não têm flores nem frutos.",
+        "Estróbilos: o masculino produz pólen e o feminino produz óvulos.",
+        "Polinização pelo vento e tubo polínico: reprodução sem água.",
+        "Sementes nuas protegem o embrião e podem ser espalhadas por animais."
+      ]
+    }
+  ]
+}

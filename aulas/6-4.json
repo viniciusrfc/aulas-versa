@@ -1,0 +1,200 @@
+{
+  "id": "6-4",
+  "titulo": "Angiospermas: flor, fruto e semente",
+  "capitulo": "Cap. 06 · Classificação dos vegetais",
+  "paginas": "260–268",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Angiospermas",
+      "subtitulo": "Flor, fruto e semente",
+      "imagem": "midia/grupos-angiosperma.jpg"
+    },
+    {
+      "tipo": "quiz",
+      "disparadora": true,
+      "pergunta": "Qual destas plantas NÃO é uma angiosperma?",
+      "alternativas": [
+        "Ipê-amarelo",
+        "Feijão",
+        "Araucária",
+        "Café"
+      ],
+      "correta": 2,
+      "explicacao": "A araucária não tem flores nem frutos: é uma gimnosperma. Ipê, feijão e café têm flores e frutos."
+    },
+    {
+      "tipo": "animacao",
+      "titulo": "Os 4 grupos: angiospermas",
+      "video": "midia/grupos-vegetais.mp4",
+      "etapas": [
+        {
+          "titulo": "Angiospermas",
+          "inicio": 41,
+          "fim": 54.4,
+          "pontos": [
+            {
+              "x": 53,
+              "y": 17,
+              "rotulo": "Flor",
+              "explicacao": "Pétalas coloridas e perfume atraem polinizadores, como a abelha, que levam o pólen de uma flor a outra."
+            },
+            {
+              "x": 46,
+              "y": 38,
+              "rotulo": "Vasos condutores",
+              "explicacao": "As angiospermas também têm vasos: a água sobe pelo xilema e o alimento é distribuído pelo floema."
+            },
+            {
+              "x": 21,
+              "y": 80,
+              "rotulo": "Fruto e sementes",
+              "explicacao": "O ovário da flor vira o fruto, que protege as sementes. Dentro da maçã cortada aparecem as sementes."
+            }
+          ]
+        },
+        {
+          "titulo": "Comparando os 4 grupos",
+          "inicio": 55,
+          "fim": 62.9
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "As partes da flor",
+      "pagina": "261",
+      "topicos": [
+        "**Cálice** (sépalas): protege a flor em formação.",
+        "**Corola** (pétalas): cores e perfume atraem os polinizadores.",
+        "**Androceu** (masculino): estames, com filamento e **antera**, onde se forma o pólen.",
+        "**Gineceu** (feminino): **estigma**, que recebe o pólen; **estilete**; e **ovário**, com os óvulos."
+      ]
+    },
+    {
+      "tipo": "arrastar",
+      "titulo": "Masculino, feminino ou proteção?",
+      "instrucao": "Classifique as partes da flor (p. 261).",
+      "alvos": [
+        {
+          "id": "and",
+          "titulo": "Androceu (masculino)"
+        },
+        {
+          "id": "gin",
+          "titulo": "Gineceu (feminino)"
+        },
+        {
+          "id": "pro",
+          "titulo": "Proteção e atração"
+        }
+      ],
+      "rotulos": [
+        {
+          "texto": "Antera",
+          "alvo": "and"
+        },
+        {
+          "texto": "Filamento",
+          "alvo": "and"
+        },
+        {
+          "texto": "Estigma",
+          "alvo": "gin"
+        },
+        {
+          "texto": "Estilete",
+          "alvo": "gin"
+        },
+        {
+          "texto": "Ovário",
+          "alvo": "gin"
+        },
+        {
+          "texto": "Pétalas (corola)",
+          "alvo": "pro"
+        },
+        {
+          "texto": "Sépalas (cálice)",
+          "alvo": "pro"
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Da flor ao fruto",
+      "pagina": "260, 262, 264",
+      "topicos": [
+        "**Polinização**: o pólen vai da antera ao estigma, levado pelo vento, pela água ou por animais.",
+        "O pólen forma o **tubo polínico**, que desce até o óvulo: ocorre a **dupla fecundação**, exclusiva das angiospermas.",
+        "O **óvulo** vira **semente** e o **ovário** vira **fruto**, que protege a semente e ajuda a espalhá-la.",
+        "A semente tem casca, endosperma e embrião. O milho tem **1 cotilédone**; o feijão tem **2**."
+      ],
+      "imagem": "midia/grupos-angiosperma.jpg"
+    },
+    {
+      "tipo": "arrastar",
+      "titulo": "Classifique as plantas",
+      "instrucao": "Registros de uma visita ao Jardim Botânico (p. 266). Em que grupo fica cada planta?",
+      "alvos": [
+        {
+          "id": "bri",
+          "titulo": "Briófita"
+        },
+        {
+          "id": "pte",
+          "titulo": "Pteridófita"
+        },
+        {
+          "id": "gim",
+          "titulo": "Gimnosperma"
+        },
+        {
+          "id": "ang",
+          "titulo": "Angiosperma"
+        }
+      ],
+      "rotulos": [
+        {
+          "texto": "3 m, com frutos e sementes no chão",
+          "alvo": "ang"
+        },
+        {
+          "texto": "2 cm, sem sementes nem folhas verdadeiras",
+          "alvo": "bri"
+        },
+        {
+          "texto": "6 m, pinhas abertas, sem flores",
+          "alvo": "gim"
+        },
+        {
+          "texto": "1 m, caule e folhas, sem sementes",
+          "alvo": "pte"
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "pergunta": "Depois da fecundação, o fruto se forma a partir de qual parte da flor?",
+      "alternativas": [
+        "Pétala",
+        "Antera",
+        "Ovário",
+        "Sépala"
+      ],
+      "correta": 2,
+      "explicacao": "O ovário se desenvolve e vira o fruto. Os óvulos dentro dele viram as sementes."
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo do capítulo",
+      "topicos": [
+        "Briófitas: sem vasos, sem sementes.",
+        "Pteridófitas: com vasos, sem sementes.",
+        "Gimnospermas: com vasos e sementes nuas, sem flores nem frutos.",
+        "Angiospermas: com vasos, flores, frutos e sementes."
+      ],
+      "imagem": "midia/grupos-resumo.jpg"
+    }
+  ]
+}

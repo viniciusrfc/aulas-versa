@@ -1,0 +1,189 @@
+{
+  "id": "6-1",
+  "titulo": "Reino Plantae e briófitas",
+  "capitulo": "Cap. 06 · Classificação dos vegetais",
+  "paginas": "249–253",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Reino Plantae e briófitas",
+      "subtitulo": "Como os cientistas organizam as plantas",
+      "imagem": "midia/grupos-intro.jpg"
+    },
+    {
+      "tipo": "quiz",
+      "disparadora": true,
+      "pergunta": "O que TODAS as plantas têm em comum?",
+      "alternativas": [
+        "Todas têm flores",
+        "Todas fazem fotossíntese",
+        "Todas produzem sementes",
+        "Todas têm mais de 1 metro"
+      ],
+      "correta": 1,
+      "explicacao": "As plantas usam a luz do Sol para produzir o próprio alimento: a fotossíntese. Flores e sementes só aparecem em alguns grupos."
+    },
+    {
+      "tipo": "animacao",
+      "titulo": "Relembrando a fotossíntese",
+      "video": "midia/fotossintese.mp4",
+      "etapas": [
+        {
+          "titulo": "Luz do Sol",
+          "inicio": 4,
+          "fim": 11.5
+        },
+        {
+          "titulo": "Água e sais",
+          "inicio": 12,
+          "fim": 19.5
+        },
+        {
+          "titulo": "Gás carbônico",
+          "inicio": 20,
+          "fim": 27.5
+        },
+        {
+          "titulo": "Oxigênio e glicose",
+          "inicio": 28,
+          "fim": 36.5
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Como classificar as plantas?",
+      "pagina": "249, 251",
+      "topicos": [
+        "Os botânicos observam três características: **vasos condutores**, **sementes** e **frutos**.",
+        "Com elas, o Reino Plantae é dividido em **4 grupos**: briófitas, pteridófitas, gimnospermas e angiospermas.",
+        "Todas as plantas fazem fotossíntese e servem de base para muitas cadeias alimentares."
+      ],
+      "imagem": "midia/grupos-resumo.jpg"
+    },
+    {
+      "tipo": "animacao",
+      "titulo": "Os 4 grupos: briófitas",
+      "video": "midia/grupos-vegetais.mp4",
+      "etapas": [
+        {
+          "titulo": "Os 4 grupos",
+          "inicio": 0,
+          "fim": 4.4
+        },
+        {
+          "titulo": "Briófitas",
+          "inicio": 5,
+          "fim": 16.4,
+          "pontos": [
+            {
+              "x": 52,
+              "y": 32,
+              "rotulo": "Gametófito",
+              "explicacao": "O tufo verde que vemos é o gametófito, a fase mais duradoura. Os filoides fazem a fotossíntese."
+            },
+            {
+              "x": 48,
+              "y": 60,
+              "rotulo": "Água por difusão",
+              "explicacao": "Sem vasos condutores, a água passa de célula em célula. Por isso os musgos são pequenos e vivem em lugares úmidos."
+            },
+            {
+              "x": 84,
+              "y": 12,
+              "rotulo": "Esporos",
+              "explicacao": "A cápsula do esporófito libera esporos. Em lugar úmido e sombreado, cada esporo origina um novo gametófito."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Briófitas: os musgos",
+      "pagina": "251–252",
+      "topicos": [
+        "Plantas **pequenas**, de lugares **úmidos e sombreados**.",
+        "**Não têm vasos condutores**: a água passa de célula em célula (difusão). Por isso não crescem muito.",
+        "Não têm flores, frutos nem sementes. Reproduzem-se por **esporos**.",
+        "**Rizoides** fixam a planta; **filoides** fazem a fotossíntese."
+      ],
+      "imagem": "midia/grupos-briofita.jpg"
+    },
+    {
+      "tipo": "arrastar",
+      "titulo": "Gametófito ou esporófito?",
+      "instrucao": "Leve cada característica para a fase certa do ciclo do musgo (p. 252).",
+      "alvos": [
+        {
+          "id": "gam",
+          "titulo": "Gametófito"
+        },
+        {
+          "id": "esp",
+          "titulo": "Esporófito"
+        }
+      ],
+      "rotulos": [
+        {
+          "texto": "Fase mais duradoura e visível",
+          "alvo": "gam"
+        },
+        {
+          "texto": "Tem rizoides e filoides",
+          "alvo": "gam"
+        },
+        {
+          "texto": "Produz os gametas",
+          "alvo": "gam"
+        },
+        {
+          "texto": "Tem a cápsula e a caliptra",
+          "alvo": "esp"
+        },
+        {
+          "texto": "Produz os esporos",
+          "alvo": "esp"
+        },
+        {
+          "texto": "Cresce sobre o gametófito feminino",
+          "alvo": "esp"
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "pergunta": "Por que as briófitas são plantas pequenas?",
+      "alternativas": [
+        "Porque vivem na sombra",
+        "Porque não têm vasos condutores",
+        "Porque não fazem fotossíntese",
+        "Porque não têm folhas"
+      ],
+      "correta": 1,
+      "explicacao": "Sem vasos condutores, a água e os nutrientes passam por difusão, de célula em célula. Esse transporte lento limita o tamanho da planta."
+    },
+    {
+      "tipo": "quiz",
+      "pergunta": "Por que o musgo precisa de água para se reproduzir?",
+      "alternativas": [
+        "Para os esporos germinarem no escuro",
+        "Para os anterozoides nadarem até a oosfera",
+        "Para a cápsula se abrir",
+        "Para os rizoides crescerem"
+      ],
+      "correta": 1,
+      "explicacao": "Os anterozoides (gametas masculinos) precisam nadar até a oosfera para fecundá-la. Sem água, não há fecundação."
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo da aula",
+      "topicos": [
+        "Plantas fazem fotossíntese e são classificadas em 4 grupos.",
+        "Critérios: vasos condutores, sementes e frutos.",
+        "Briófitas (musgos): sem vasos, pequenas, vivem em lugares úmidos.",
+        "Ciclo alternado: gametófito (visível) e esporófito (produz esporos)."
+      ]
+    }
+  ]
+}

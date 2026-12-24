@@ -1,0 +1,40 @@
+{
+  "unidade": "Unidade 2 — Movimento, matéria e plantas",
+  "serie": "9º ano",
+  "componente": "Ciências",
+  "capitulos": [
+    {
+      "numero": "04",
+      "titulo": "O referencial e o conceito de movimento",
+      "aulas": [
+        { "id": "4-1", "titulo": "Referencial, movimento e repouso", "paginas": "204–205", "status": "em-producao" },
+        { "id": "4-2", "titulo": "Trajetória e posição", "paginas": "206–208", "status": "em-producao" },
+        { "id": "4-3", "titulo": "Deslocamento × distância percorrida", "paginas": "209–212", "status": "em-producao" },
+        { "id": "4-4", "titulo": "Velocidade média e movimento uniforme", "paginas": "213–218", "status": "em-producao" },
+        { "id": "4-5", "titulo": "Aceleração e gravidade", "paginas": "219–221", "status": "em-producao" }
+      ]
+    },
+    {
+      "numero": "05",
+      "titulo": "Elementos e ligações químicas",
+      "aulas": [
+        { "id": "5-1", "titulo": "Elementos e substâncias simples e compostas", "paginas": "223–224", "status": "em-producao" },
+        { "id": "5-2", "titulo": "História da tabela periódica", "paginas": "224–226", "status": "em-producao" },
+        { "id": "5-3", "titulo": "Organização da tabela: grupos, períodos e metais", "paginas": "227–233", "status": "em-producao" },
+        { "id": "5-4", "titulo": "Regra do octeto e ligação iônica", "paginas": "234–238", "status": "em-producao" },
+        { "id": "5-5", "titulo": "Ligação covalente e fórmulas de Lewis", "paginas": "238–242", "status": "em-producao" },
+        { "id": "5-6", "titulo": "Ligação metálica e ligas", "paginas": "242–246", "status": "em-producao" }
+      ]
+    },
+    {
+      "numero": "06",
+      "titulo": "Classificação dos vegetais",
+      "aulas": [
+        { "id": "6-1", "titulo": "Reino Plantae e briófitas", "paginas": "249–253", "status": "pronta" },
+        { "id": "6-2", "titulo": "Pteridófitas", "paginas": "254–256", "status": "pronta" },
+        { "id": "6-3", "titulo": "Gimnospermas", "paginas": "257–259", "status": "pronta" },
+        { "id": "6-4", "titulo": "Angiospermas: flor, fruto e semente", "paginas": "260–268", "status": "pronta" }
+      ]
+    }
+  ]
+}
