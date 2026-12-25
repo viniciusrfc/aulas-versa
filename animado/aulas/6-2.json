@@ -1,0 +1,155 @@
+{
+  "id": "6-2",
+  "titulo": "Pteridófitas",
+  "capitulo": "Cap. 06 · Classificação dos vegetais",
+  "paginas": "254–256",
+  "slides": [
+    {
+      "tipo": "capa",
+      "titulo": "Pteridófitas",
+      "subtitulo": "Samambaias, avencas e cavalinhas",
+      "imagem": "midia/grupos-pteridofita.jpg"
+    },
+    {
+      "tipo": "quiz",
+      "disparadora": true,
+      "pergunta": "Samambaias podem ser bem maiores que musgos. O que elas têm que os musgos não têm?",
+      "alternativas": [
+        "Flores",
+        "Sementes",
+        "Vasos condutores",
+        "Frutos"
+      ],
+      "correta": 2,
+      "explicacao": "Os vasos condutores transportam água e nutrientes por todo o corpo da planta. Isso permite que as pteridófitas atinjam um porte maior."
+    },
+    {
+      "tipo": "animacao",
+      "titulo": "Os 4 grupos: pteridófitas",
+      "video": "midia/grupos-vegetais.mp4",
+      "etapas": [
+        {
+          "titulo": "Pteridófitas",
+          "inicio": 17,
+          "fim": 28.4,
+          "pontos": [
+            {
+              "x": 40,
+              "y": 45,
+              "rotulo": "Frondes",
+              "explicacao": "As folhas das samambaias se chamam frondes e são divididas em folíolos."
+            },
+            {
+              "x": 47,
+              "y": 56,
+              "rotulo": "Vasos condutores",
+              "explicacao": "Levam água e nutrientes para toda a planta. Isso permite que as pteridófitas cresçam mais que as briófitas."
+            },
+            {
+              "x": 58,
+              "y": 50,
+              "rotulo": "Soros",
+              "explicacao": "Pontinhos amarelados embaixo das folhas. Dentro deles, os esporângios produzem os esporos."
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "tipo": "texto",
+      "titulo": "Pteridófitas",
+      "pagina": "254",
+      "topicos": [
+        "Têm **vasos condutores**, mas **não têm flores, frutos nem sementes**.",
+        "Vivem principalmente em lugares úmidos e sombreados.",
+        "O caule, chamado **rizoma**, costuma crescer na horizontal, debaixo da terra.",
+        "As folhas são **frondes**, divididas em **folíolos**. Embaixo delas ficam os **soros**, que produzem os esporos.",
+        "Curiosidade: o trevo-de-quatro-folhas **não** é pteridófita: ele tem flores e sementes."
+      ],
+      "imagem": "midia/grupos-pteridofita.jpg"
+    },
+    {
+      "tipo": "arrastar",
+      "titulo": "O ciclo da samambaia",
+      "instrucao": "Coloque as etapas do ciclo reprodutivo na ordem certa (p. 255).",
+      "alvos": [
+        {
+          "id": "1",
+          "titulo": "1º"
+        },
+        {
+          "id": "2",
+          "titulo": "2º"
+        },
+        {
+          "id": "3",
+          "titulo": "3º"
+        },
+        {
+          "id": "4",
+          "titulo": "4º"
+        },
+        {
+          "id": "5",
+          "titulo": "5º"
+        }
+      ],
+      "rotulos": [
+        {
+          "texto": "Samambaia adulta com soros",
+          "alvo": "1"
+        },
+        {
+          "texto": "Esporos liberados pelo vento",
+          "alvo": "2"
+        },
+        {
+          "texto": "Esporo germina e forma o prótalo",
+          "alvo": "3"
+        },
+        {
+          "texto": "Anterozoide nada até a oosfera",
+          "alvo": "4"
+        },
+        {
+          "texto": "Zigoto vira uma nova samambaia",
+          "alvo": "5"
+        }
+      ]
+    },
+    {
+      "tipo": "quiz",
+      "pergunta": "Onde ficam os soros de uma samambaia?",
+      "alternativas": [
+        "Na raiz",
+        "Na face de baixo das folhas",
+        "Dentro do caule",
+        "Nas flores"
+      ],
+      "correta": 1,
+      "explicacao": "Os soros são pontinhos amarelados na face inferior das folhas. Dentro deles, os esporângios produzem os esporos."
+    },
+    {
+      "tipo": "quiz",
+      "pergunta": "Uma planta tem 1 m de altura, caule e folhas, mas não tem frutos nem sementes. Ela é…",
+      "alternativas": [
+        "Briófita",
+        "Pteridófita",
+        "Gimnosperma",
+        "Angiosperma"
+      ],
+      "correta": 1,
+      "explicacao": "Caule e folhas verdadeiros (com vasos) e porte de 1 m, sem sementes: é uma pteridófita, como a samambaia (atividade da p. 266)."
+    },
+    {
+      "tipo": "resumo",
+      "titulo": "Resumo da aula",
+      "topicos": [
+        "Pteridófitas têm vasos condutores e por isso crescem mais que as briófitas.",
+        "Não têm flores, frutos nem sementes: reproduzem-se por esporos.",
+        "Rizoma (caule), frondes (folhas) e soros (esporos).",
+        "A fecundação depende de água: o anterozoide nada até a oosfera."
+      ]
+    }
+  ]
+}
